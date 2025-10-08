@@ -1,3 +1,4 @@
+import { Link, NavLink } from 'react-router';
 import git_logo from '../assets/git-logo.png'
 import icon from '../assets/logo.png'
 
@@ -12,18 +13,18 @@ const Navbar = () => {
                     <ul
                         tabIndex={0}
                         className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-                        <li><a>Home</a></li>
-                        <li><a href="">Apps</a></li>
-                        <li><a>Installation</a></li>
+                        <li><NavLink to='/'>Home</NavLink></li>
+                        <li><NavLink to='/apps'>Apps</NavLink></li>
+                        <li><NavLink to='/installation'>Installation</NavLink></li>
                     </ul>
                 </div>
-                <a className=" flex justify-center items-center cursor-pointer font-bold"><img width={35} src={icon} alt="" />HERO.IO</a>
+                <Link to='/' className=" flex justify-center items-center cursor-pointer font-bold gap-1"><img width={35} src={icon} alt="" />HERO.IO</Link>
             </div>
             <div className="navbar-center hidden lg:flex">
                 <ul className="menu menu-horizontal px-1">
-                    <li><a className='hover:bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text hover:text-transparent'>Home</a></li>
-                    <li><a className='hover:bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text hover:text-transparent'>Apps</a></li>
-                    <li><a className='hover:bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text hover:text-transparent'>Installation</a></li>
+                    <li><NavLink to='/' className='hover:bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text hover:text-transparent '>Home</NavLink></li>
+                    <li><NavLink to='/apps' className='hover:bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text hover:text-transparent'>Apps</NavLink></li>
+                    <li><NavLink to='/installation' className='hover:bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text hover:text-transparent'>Installation</NavLink></li>
                 </ul>
             </div>
             <div className="navbar-end">
