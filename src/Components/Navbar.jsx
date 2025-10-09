@@ -21,14 +21,19 @@ const Navbar = () => {
                 <Link to='/' className=" flex justify-center items-center cursor-pointer font-bold gap-1"><img width={35} src={icon} alt="" />HERO.IO</Link>
             </div>
             <div className="navbar-center hidden lg:flex">
-                <ul className="menu menu-horizontal px-1">
-                    <li><NavLink to='/' className='hover:bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text hover:text-transparent '>Home</NavLink></li>
-                    <li><NavLink to='/apps' className='hover:bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text hover:text-transparent'>Apps</NavLink></li>
-                    <li><NavLink to='/installation' className='hover:bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text hover:text-transparent'>Installation</NavLink></li>
+                <ul className="menu menu-horizontal px-1 gap-5">
+                    <li><NavLink to='/' className={({ isActive }) =>
+                        isActive ? 'bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text  text-transparent border-b-1 border-[#00000083] rounded-none pb-0.5' : 'text-black hover:bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text hover:text-transparent'}>Home</NavLink></li>
+
+                    <li><NavLink to='/apps' className={({ isActive }) =>
+                        isActive ? 'bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text  text-transparent border-b-1 border-[#00000083] rounded-none pb-0.5' : 'text-black hover:bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text hover:text-transparent'}>Apps</NavLink></li>
+
+                    <li><NavLink to='/installation' className={({ isActive }) =>
+                        isActive ? 'bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text  text-transparent border-b-1 border-[#00000083] rounded-none pb-0.5' : 'text-black hover:bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text hover:text-transparent'}>Installation</NavLink></li>
                 </ul>
             </div>
             <div className="navbar-end">
-                <a className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white py-3 px-4">
+                <a className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white py-3 px-4" href='https://github.com/mdalihasan899'>
                     <img src={git_logo} alt="" /> Contribute</a>
             </div>
         </div>

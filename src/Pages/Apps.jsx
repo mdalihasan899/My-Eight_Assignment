@@ -1,9 +1,19 @@
 import { useLoaderData } from "react-router";
 import AppCards from "../Components/AppCards";
+import AppSearch from "../Components/AppSearch";
+import { useState } from "react";
+import AppNotFound from "./AppNotFound";
+
+
 
 
 const Apps = () => {
     const AllApps = useLoaderData();
+    const [searchTerm, setSearchTerm] = useState("");
+
+    const filteredApps = AllApps.filter(app =>
+        app.title.toLowerCase().includes(searchTerm.toLowerCase())
+    );
 
 
     return (
@@ -14,32 +24,22 @@ const Apps = () => {
             </div>
 
             <div className=' flex justify-between items-center'>
-                <h1 className=" font-semibold text-2xl">(<span>132</span> ) Apps Found</h1>
+                <h1 className=" font-semibold text-2xl">(<span>{filteredApps.length}</span>) Apps Found</h1>
 
-                <label className="input">
-                    <svg className="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <g
-                            strokeLinejoin="round"
-                            strokeLinecap="round"
-                            strokeWidth="2.5"
-                            fill="none"
-                            stroke="currentColor"
-                        >
-                            <circle cx="11" cy="11" r="8"></circle>
-                            <path d="m21 21-4.3-4.3"></path>
-                        </g>
-                    </svg>
-                    <input type="search" required placeholder="Search Apps" />
-                </label>
+                <AppSearch searchTerm={searchTerm} setSearchTerm={setSearchTerm} />
             </div>
 
 
-            <div className='grid grid-cols-4 gap-3 my-10'>
-                {
-                    AllApps.map(AllApp =>(
-                        <AppCards key={AllApp.id} AllApp={AllApp}></AppCards>
+            <div className="grid grid-cols-4 gap-3 my-10">
+                {filteredApps.length > 0 ? (
+                    filteredApps.map(app => (
+                        <AppCards key={app.id} AllApp={app} />
                     ))
-                }
+                ) : (
+                    <div className="col-span-4 flex justify-center items-center my-10">
+                        <AppNotFound></AppNotFound>
+                    </div>
+                )}
             </div>
         </div>
     );
