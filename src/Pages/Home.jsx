@@ -11,7 +11,7 @@ const Home = () => {
                 <HeroSection></HeroSection>
             </div>
 
-            <div className='grid grid-cols-4 gap-3 px-20'>
+            <div className='grid grid-cols-4 max-md:grid-cols-2 gap-3 px-20 max-md:px-5 max-lg:px-10'>
                 {
                     apps.map(app => (
                         <HomeAppCards key={app.id} app={app}></HomeAppCards>

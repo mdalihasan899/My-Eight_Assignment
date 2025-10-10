@@ -8,8 +8,8 @@ const HomeAppCards = ({ app }) => {
 
     return (
         <div>
-            <div className=' flex flex-col justify-between gap-3 bg-white p-4 rounded-md h-[425px] cursor-pointer hover:scale-105 transition ease-in-out'>
-                <div><img src={image} alt="" className='w-full h-full object-cover rounded-xl' /></div>
+            <div className=' flex flex-col justify-between gap-3 bg-white p-4 rounded-md h-[425px] max-lg:h-[325px] max-md:h-[325px] cursor-pointer hover:scale-105 transition ease-in-out'>
+                <div><img src={image} alt="" className='w-full h-full object-cover rounded-xl ' /></div>
                 <div>
                     <h1 className='py-4 text-start'>{title}</h1>
                     <div className=' flex justify-between'>

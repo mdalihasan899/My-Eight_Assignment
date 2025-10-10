@@ -4,7 +4,7 @@ import icon from '../assets/logo.png'
 
 const Navbar = () => {
     return (
-        <div className="navbar bg-base-100 shadow-sm px-20 py-4">
+        <div className="navbar bg-base-100 shadow-sm px-20 max-md:px-7 max-lg:px-10 py-4">
             <div className="navbar-start">
                 <div className="dropdown">
                     <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">

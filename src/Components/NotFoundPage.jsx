@@ -1,6 +1,6 @@
 import NotFound from "../assets/App-Error.png";
 
-const AppNotFound = () => {
+const NotFoundPage = () => {
   return (
     <div className=" flex flex-col items-center">
       <img src={NotFound} alt="App Not Found" className="w-64 mb-3" />
@@ -9,4 +9,4 @@ const AppNotFound = () => {
   );
 };
 
-export default AppNotFound;
+export default NotFoundPage;

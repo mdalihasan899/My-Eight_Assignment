@@ -4,13 +4,14 @@ import Apps from '../pages/Apps';
 import Main_layout from '../Layout/Main_layout';
 import ErrorPage from '../Pages/ErrorPage';
 import Installation from '../Pages/Installation';
+import AppDetail from '../Pages/AppDetail';
 
 const router = createBrowserRouter([
     {
         path: '/',
         element: <Main_layout></Main_layout>,
         errorElement: <ErrorPage></ErrorPage>,
-        hydrateFallbackElement: <p>lodding...</p>,
+        hydrateFallbackElement: <p>lodding... its me</p>,
 
         children: [
             {
@@ -25,11 +26,16 @@ const router = createBrowserRouter([
             {
                 path: '/apps',
                 element: <Apps></Apps>,
-                loader: () => fetch('/AllAppsData.json')
+                loader: () => fetch('/AllAppsData.json'),
+            },
+            {
+                path: '/apps/details/:id',
+                element: <AppDetail></AppDetail>,
+                
             },
             {
                 path: '/installation',
-                element: <Installation></Installation>
+                element: <Installation></Installation>,
             },
             {
                 path: '*',

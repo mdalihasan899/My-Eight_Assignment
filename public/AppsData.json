@@ -1,146 +1,266 @@
 [
   {
-    "image": "https://i.imghippo.com/files/yHqS3808keM.png",
-    "title": "Asphalt 9: Legends",
-    "companyName": "Gameloft SE",
-    "id": 1,
-    "description": "High-speed arcade racing game with stunning graphics and real hypercars from top brands.",
-    "size": 3.2,
-    "reviews": 2900000,
-    "ratingAvg": 4.5,
-    "downloads": 100,
-    "ratings": [
-      { "name": "1 star", "count": 80000 },
-      { "name": "2 star", "count": 60000 },
-      { "name": "3 star", "count": 150000 },
-      { "name": "4 star", "count": 450000 },
-      { "name": "5 star", "count": 2160000 }
-    ]
-  },
-  {
-    "image": "https://i.imghippo.com/files/CB1821dX.png",
-    "title": "Grand Theft Auto V",
-    "companyName": "Rockstar Games",
-    "id": 2,
-    "description": "An open-world action-adventure game set in the fictional state of San Andreas.",
-    "size": 95.0,
-    "reviews": 2100000,
-    "ratingAvg": 4.8,
-    "downloads": 215,
-    "ratings": [
-      { "name": "1 star", "count": 40000 },
-      { "name": "2 star", "count": 20000 },
-      { "name": "3 star", "count": 80000 },
-      { "name": "4 star", "count": 350000 },
-      { "name": "5 star", "count": 1600000 }
-    ]
-  },
-  {
-    "image": "https://i.imghippo.com/files/jAI4206UhQ.jpg",
-    "title": "Call of Duty: Mobile",
-    "companyName": "Activision Publishing, Inc.",
-    "id": 3,
-    "description": "Multiplayer first-person shooter featuring classic COD maps, modes, and battle royale.",
-    "size": 4.2,
-    "reviews": 17000000,
-    "ratingAvg": 4.3,
-    "downloads": 500,
-    "ratings": [
-      { "name": "1 star", "count": 400000 },
-      { "name": "2 star", "count": 250000 },
-      { "name": "3 star", "count": 800000 },
-      { "name": "4 star", "count": 3500000 },
-      { "name": "5 star", "count": 12500000 }
-    ]
-  },
-  {
-    "image": "https://i.imghippo.com/files/fOu3460ZU.webp",
-    "title": "Clash of Clans",
-    "companyName": "Supercell",
-    "id": 4,
-    "description": "Build your village, raise a clan, and compete in epic clan wars in this strategy game.",
-    "size": 312.0,
-    "reviews": 63000000,
-    "ratingAvg": 4.6,
-    "downloads": 500,
-    "ratings": [
-      { "name": "1 star", "count": 900000 },
-      { "name": "2 star", "count": 600000 },
-      { "name": "3 star", "count": 1500000 },
-      { "name": "4 star", "count": 9000000 },
-      { "name": "5 star", "count": 52000000 }
-    ]
-  },
-  {
-    "image": "https://i.imghippo.com/files/BJM5999kA.webp",
-    "title": "Free Fire",
-    "companyName": "Garena International I",
-    "id": 5,
-    "description": "Survival battle royale with fast-paced 10-minute matches and unique character abilities.",
-    "size": 800.0,
-    "reviews": 115000000,
-    "ratingAvg": 4.2,
-    "downloads": 1000,
-    "ratings": [
-      { "name": "1 star", "count": 2500000 },
-      { "name": "2 star", "count": 1500000 },
-      { "name": "3 star", "count": 5000000 },
-      { "name": "4 star", "count": 30000000 },
-      { "name": "5 star", "count": 77500000 }
-    ]
-  },
-  {
-    "image": "https://i.imghippo.com/files/Qkvu3461Ek.png",
-    "title": "PUBG Mobile",
-    "companyName": "Level Infinite / Krafton",
-    "id": 6,
-    "description": "The original battle royale shooter with realistic weapons and immersive gameplay.",
-    "size": 1.7,
-    "reviews": 45000000,
-    "ratingAvg": 4.4,
-    "downloads": 500,
-    "ratings": [
-      { "name": "1 star", "count": 800000 },
-      { "name": "2 star", "count": 500000 },
-      { "name": "3 star", "count": 1500000 },
-      { "name": "4 star", "count": 7000000 },
-      { "name": "5 star", "count": 36000000 }
-    ]
-  },
-  {
-    "image": "https://i.imghippo.com/files/XJc6592vyQ.webp",
-    "title": "Delta Force: Hawk Ops",
-    "companyName": "TiMi Studio Group",
-    "id": 7,
-    "description": "A tactical first-person shooter reboot of the classic Delta Force franchise.",
-    "size": 10.0,
-    "reviews": 850000,
-    "ratingAvg": 4.4,
-    "downloads": 10,
-    "ratings": [
-      { "name": "1 star", "count": 10000 },
-      { "name": "2 star", "count": 15000 },
-      { "name": "3 star", "count": 40000 },
-      { "name": "4 star", "count": 150000 },
-      { "name": "5 star", "count": 635000 }
-    ]
-  },
-  {
-    "image": "https://i.imghippo.com/files/lF1674N.png",
-    "title": "EA SPORTS FC Mobile",
-    "companyName": "ELECTRONIC ARTS",
-    "id": 8,
-    "description": "Build your dream football team and compete in real-time matches with top players.",
-    "size": 2.3,
-    "reviews": 40000000,
-    "ratingAvg": 4.4,
-    "downloads": 500,
-    "ratings": [
-      { "name": "1 star", "count": 600000 },
-      { "name": "2 star", "count": 400000 },
-      { "name": "3 star", "count": 1500000 },
-      { "name": "4 star", "count": 7000000 },
-      { "name": "5 star", "count": 31000000 }
-    ]
-  }
+        "image": "https://i.imghippo.com/files/yHqS3808keM.png",
+        "title": "Asphalt 9: Legends",
+        "companyName": "Gameloft SE",
+        "id": 1,
+        "description": "High-speed arcade racing game with stunning graphics and real hypercars from top brands.",
+        "size": 3.2,
+        "reviews": 29,
+        "ratingAvg": 4.5,
+        "downloads": 100,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 80000
+            },
+            {
+                "name": "2 star",
+                "count": 60000
+            },
+            {
+                "name": "3 star",
+                "count": 150000
+            },
+            {
+                "name": "4 star",
+                "count": 450000
+            },
+            {
+                "name": "5 star",
+                "count": 2160000
+            }
+        ]
+    },
+    {
+        "image": "https://i.imghippo.com/files/CB1821dX.png",
+        "title": "Grand Theft Auto V",
+        "companyName": "Rockstar Games",
+        "id": 2,
+        "description": "An open-world action-adventure game set in the fictional state of San Andreas.",
+        "size": 95.0,
+        "reviews": 21,
+        "ratingAvg": 4.8,
+        "downloads": 215,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 40000
+            },
+            {
+                "name": "2 star",
+                "count": 20000
+            },
+            {
+                "name": "3 star",
+                "count": 80000
+            },
+            {
+                "name": "4 star",
+                "count": 350000
+            },
+            {
+                "name": "5 star",
+                "count": 1600000
+            }
+        ]
+    },
+    {
+        "image": "https://i.imghippo.com/files/jAI4206UhQ.jpg",
+        "title": "Call of Duty: Mobile",
+        "companyName": "Activision Publishing, Inc.",
+        "id": 3,
+        "description": "Multiplayer first-person shooter featuring classic COD maps, modes, and battle royale.",
+        "size": 4.2,
+        "reviews": 17,
+        "ratingAvg": 4.3,
+        "downloads": 500,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 400000
+            },
+            {
+                "name": "2 star",
+                "count": 250000
+            },
+            {
+                "name": "3 star",
+                "count": 800000
+            },
+            {
+                "name": "4 star",
+                "count": 3500000
+            },
+            {
+                "name": "5 star",
+                "count": 12500000
+            }
+        ]
+    },
+    {
+        "image": "https://i.imghippo.com/files/fOu3460ZU.webp",
+        "title": "Clash of Clans",
+        "companyName": "Supercell",
+        "id": 4,
+        "description": "Build your village, raise a clan, and compete in epic clan wars in this strategy game.",
+        "size": 312.0,
+        "reviews": 63,
+        "ratingAvg": 4.6,
+        "downloads": 500,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 900000
+            },
+            {
+                "name": "2 star",
+                "count": 600000
+            },
+            {
+                "name": "3 star",
+                "count": 1500000
+            },
+            {
+                "name": "4 star",
+                "count": 9000000
+            },
+            {
+                "name": "5 star",
+                "count": 52000000
+            }
+        ]
+    },
+    {
+        "image": "https://i.imghippo.com/files/BJM5999kA.webp",
+        "title": "Free Fire",
+        "companyName": "Garena International I",
+        "id": 5,
+        "description": "Survival battle royale with fast-paced 10-minute matches and unique character abilities.",
+        "size": 800.0,
+        "reviews": 115,
+        "ratingAvg": 4.2,
+        "downloads": 1000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 2500000
+            },
+            {
+                "name": "2 star",
+                "count": 1500000
+            },
+            {
+                "name": "3 star",
+                "count": 5000000
+            },
+            {
+                "name": "4 star",
+                "count": 30000000
+            },
+            {
+                "name": "5 star",
+                "count": 77500000
+            }
+        ]
+    },
+    {
+        "image": "https://i.imghippo.com/files/Qkvu3461Ek.png",
+        "title": "PUBG Mobile",
+        "companyName": "Level Infinite / Krafton",
+        "id": 6,
+        "description": "The original battle royale shooter with realistic weapons and immersive gameplay.",
+        "size": 1.7,
+        "reviews": 45,
+        "ratingAvg": 4.4,
+        "downloads": 500,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 800000
+            },
+            {
+                "name": "2 star",
+                "count": 500000
+            },
+            {
+                "name": "3 star",
+                "count": 1500000
+            },
+            {
+                "name": "4 star",
+                "count": 7000000
+            },
+            {
+                "name": "5 star",
+                "count": 36000000
+            }
+        ]
+    },
+    {
+        "image": "https://i.imghippo.com/files/XJc6592vyQ.webp",
+        "title": "Delta Force: Hawk Ops",
+        "companyName": "TiMi Studio Group",
+        "id": 7,
+        "description": "A tactical first-person shooter reboot of the classic Delta Force franchise.",
+        "size": 10.0,
+        "reviews": 85,
+        "ratingAvg": 4.4,
+        "downloads": 10,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 10000
+            },
+            {
+                "name": "2 star",
+                "count": 15000
+            },
+            {
+                "name": "3 star",
+                "count": 40000
+            },
+            {
+                "name": "4 star",
+                "count": 150000
+            },
+            {
+                "name": "5 star",
+                "count": 635000
+            }
+        ]
+    },
+    {
+        "image": "https://i.imghippo.com/files/lF1674N.png",
+        "title": "EA SPORTS FC Mobile",
+        "companyName": "ELECTRONIC ARTS",
+        "id": 8,
+        "description": "Build your dream football team and compete in real-time matches with top players.",
+        "size": 2.3,
+        "reviews": 40,
+        "ratingAvg": 4.4,
+        "downloads": 500,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 600000
+            },
+            {
+                "name": "2 star",
+                "count": 400000
+            },
+            {
+                "name": "3 star",
+                "count": 1500000
+            },
+            {
+                "name": "4 star",
+                "count": 7000000
+            },
+            {
+                "name": "5 star",
+                "count": 31000000
+            }
+        ]
+    }
 ]
